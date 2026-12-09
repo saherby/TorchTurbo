@@ -1,0 +1,26 @@
+tests/engine/backends/fsdp2/test_weight_saver.py
+  s_3bf3851c5d42a1::t_ce0c05e6e2c8ca 10,18,23-24,116-136
+  s_3bf3851c5d42a1::t_dac8abd65f01fb 137-138
+src/torchturbo/models/glm5_next/model.py
+  s_3bf3851c5d42a1::t_ce0c05e6e2c8ca 4-5,12,131-139
+  s_3bf3851c5d42a1::t_4570929bd3366e 140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "661e13bd995f95362ddf0abb547a4dbb030263ae",
+  "prompts": {},
+  "sessions": {
+    "s_3bf3851c5d42a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a92-56f5-7b12-9372-d598318bce9b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_ce0c05e6e2c8ca": 1
+  }
+}
