@@ -1,0 +1,38 @@
+src/torchturbo/models/glm5_next/lf_template.py
+  s_56099bd019d8df::t_998fc5a32a08a6 1-22
+src/torchturbo/models/glm5_next/model.py
+  s_56099bd019d8df::t_998fc5a32a08a6 1-208
+src/torchturbo/models/glm5_next/__init__.py
+  s_56099bd019d8df::t_998fc5a32a08a6 1-15
+src/torchturbo/models/glm5_next/modeling_glm5_next.py
+  s_56099bd019d8df::t_998fc5a32a08a6 1-1653
+src/torchturbo/models/glm5_next/parallel_plan.py
+  s_56099bd019d8df::t_998fc5a32a08a6 1-155
+src/torchturbo/models/glm5_next/npu.py
+  s_56099bd019d8df::t_998fc5a32a08a6 1-964
+scripts/runs/glm5_next/swift_sft.sh
+  s_56099bd019d8df::t_998fc5a32a08a6 1-111
+src/torchturbo/models/glm5_next/mfu.py
+  s_56099bd019d8df::t_998fc5a32a08a6 1-87
+scripts/runs/glm5_next/lf_sft.sh
+  s_56099bd019d8df::t_998fc5a32a08a6 1-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "df5a13ad0765957a603b102fc27521cbfbfad395",
+  "prompts": {},
+  "sessions": {
+    "s_56099bd019d8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259d0-82e9-7a60-9b92-0a674b25328d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_998fc5a32a08a6": 8
+  }
+}
