@@ -1,0 +1,36 @@
+src/torchturbo/models/glm5_next/npu.py
+  s_4f2d59ad5e926e::t_e3667b3b4c9498 768-770
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fe9c5937145d3b23d749ed5ff6bc11a186d1d70e",
+  "prompts": {},
+  "sessions": {
+    "s_4f2d59ad5e926e": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "11a7db7e-e15b-49c6-b109-4009c4608101",
+        "model": "glink/Kimi-K3.1-Pro:glink_domestic"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_12aec566a3af41": 3,
+    "t_13a7b63ffc75b4": 5,
+    "t_1a176bef89cd63": 1,
+    "t_246cd618bbc96f": 3,
+    "t_29fd9026f31040": 5,
+    "t_3cb5c8850f243b": 3,
+    "t_410ba59b5598d6": 3,
+    "t_5598e8ec3191a9": 3,
+    "t_6a4ed5aafcb40a": 3,
+    "t_80de029bff3910": 3,
+    "t_848ae2e04bc2d4": 8,
+    "t_8fa5ae192d036e": 1,
+    "t_c1f36ab6cdaa41": 3,
+    "t_e3667b3b4c9498": 5,
+    "t_fe782113518811": 1
+  }
+}
