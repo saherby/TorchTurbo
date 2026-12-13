@@ -1,0 +1,20 @@
+src/torchturbo/models/glm5_next/npu.py
+  h_eb6b9e51063d35 19,804
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8e7daccbc33cfdc0009caf1ebc29ca8dfd3b8f1a",
+  "prompts": {},
+  "humans": {
+    "h_eb6b9e51063d35": {
+      "author": "saherby <world.zhou@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_56bb09c07ef7b1": 9,
+    "t_bc01438263f46c": 8,
+    "t_cf559410cfcf31": 8,
+    "t_f8cf122848609e": 9
+  }
+}
