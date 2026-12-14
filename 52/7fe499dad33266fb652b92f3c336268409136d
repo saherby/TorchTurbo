@@ -1,0 +1,31 @@
+src/torchturbo/models/glm5_next/model.py
+  s_750e25f30f6239::t_b70f176bafe861 146
+tests/models/glm5_next/test_mfu.py
+  s_750e25f30f6239::t_8d0e1b081d31b1 1-74
+src/torchturbo/models/glm5_next/mfu.py
+  s_750e25f30f6239::t_b70f176bafe861 1,4-5,12,19-62,65,130-132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "527fe499dad33266fb652b92f3c336268409136d",
+  "prompts": {},
+  "sessions": {
+    "s_750e25f30f6239": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2729d-ed91-7043-a25f-72e7d80644b3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2994c60bbb5d83": 5,
+    "t_8206aa5fe9663d": 8,
+    "t_8d0e1b081d31b1": 2,
+    "t_b70f176bafe861": 2,
+    "t_c21aedc2ee277f": 5,
+    "t_fb1457047ffd85": 8
+  }
+}
