@@ -1,0 +1,28 @@
+docs/runs/glm5_next/README_NPU.md
+  s_40c506d7af5ac6::t_93c7b977ba13e1 23-27,29-31,33,42-43,51-52,55-60,62-65,68-70,73,75-78,84-85,108-110,113,127-129,148
+  s_40c506d7af5ac6::t_c4786cbc608080 1-22,28,34-41,44-50,53-54,61,66-67,71-72,79-83,86-107,111-112,114-126,130-147,149-175,178-179,201-238
+  s_40c506d7af5ac6::t_d272d1acd9096c 32,176-177,180-191,193-200
+  s_40c506d7af5ac6::t_319e5aed41b994 74,192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c9807c21eda388a9592b93e291bef1b6fdb376b0",
+  "prompts": {},
+  "sessions": {
+    "s_40c506d7af5ac6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28cfe-ad8b-79d0-ad16-d09f40f31198",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_319e5aed41b994": 11,
+    "t_93c7b977ba13e1": 11,
+    "t_c4786cbc608080": 8,
+    "t_d272d1acd9096c": 8
+  }
+}
