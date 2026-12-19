@@ -1,0 +1,78 @@
+src/torchturbo/models/glm5_next/npu.py
+  s_7c3e6ce4923c9f::t_7ad511d16e7080 220-223
+  s_ef01efd4f0a7ac::t_b1a45c0ca161e2 13,159,161,163-171,352-362,370,379-380,418-425
+  s_ef01efd4f0a7ac::t_15ca41f13cfc34 21,23,33
+  s_7c3e6ce4923c9f::t_6f71c31575c0f6 183-186,267-268,273,286-308,373-375,396-397,402-403
+  s_7c3e6ce4923c9f::t_5a1d3a3b6680f3 20,25,172-174,187-188,207,363,365,378,382,395,406-408,427
+  s_7c3e6ce4923c9f::t_ed3dab1ad5d168 175-182,206,208,212-219,224-241,246-247,250-254,256-260,263,270-272,279-280,334,390-392
+  s_ef01efd4f0a7ac::t_ac3670e098fe71 22
+tests/models/glm5_next/test_kda.py
+  s_ef01efd4f0a7ac::t_4248f372b19470 17-20,213-214,219-221,226,229-238,242-244,246-249,253-260
+  s_7c3e6ce4923c9f::t_0eedaebbb201ac 1,85-98,215-218,227-228,239,245,252
+  s_7c3e6ce4923c9f::t_105b88521a141a 3-4,11-15,21-30,84,100-101,103-108,110-114,116-118,120-126,128-131,134,137-139,141-143,146-148,150,152-153,155-159,161,166-167,171-180,185-203,205-212,222-225,240-241
+  s_7c3e6ce4923c9f::t_a3957f4d532aae 57,99,102,109,119,140,144,149,151,160,162-165,168-170,181-184,204,250-251
+  s_ef01efd4f0a7ac::t_b9d070e7c171a0 2,5-10,16,31-56,58-83,115,127,132-133,135-136,145,154
+src/torchturbo/engine/backends/fsdp2/checkpoint/weight_loader.py
+  s_d1e7762fe28aea::t_d4199539ef6be5 342
+  s_d1e7762fe28aea::t_ebc1d8f4346655 345
+src/torchturbo/models/glm5_next/model.py
+  s_d1e7762fe28aea::t_5d087767f79bd7 3
+  s_d1e7762fe28aea::t_ebc1d8f4346655 82-86
+scripts/runs/glm5_next/lf_sft.sh
+  s_d1e7762fe28aea::t_d4199539ef6be5 6,12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7d9d34b99cbe87db9958a1f41771f5995cfacf14",
+  "prompts": {},
+  "sessions": {
+    "s_7c3e6ce4923c9f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ca7-29f3-7941-8724-6ca14bb3cd66",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    },
+    "s_d1e7762fe28aea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a281f5-3b72-7371-a705-5dba9c37ec5e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    },
+    "s_ef01efd4f0a7ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a30-61af-7a53-9b4d-8a4b910754df",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0eedaebbb201ac": 2,
+    "t_105b88521a141a": 1,
+    "t_15ca41f13cfc34": 4,
+    "t_3c1e0cb3fa8213": 1,
+    "t_4248f372b19470": 4,
+    "t_46dfb5414c020c": 1,
+    "t_4abb83bbddd2b7": 1,
+    "t_5a1d3a3b6680f3": 1,
+    "t_5ad5edbc95180a": 1,
+    "t_5d087767f79bd7": 3,
+    "t_6f71c31575c0f6": 2,
+    "t_7ad511d16e7080": 2,
+    "t_a3957f4d532aae": 2,
+    "t_b04aa4b6bedafa": 1,
+    "t_b1a45c0ca161e2": 4,
+    "t_b9d070e7c171a0": 4,
+    "t_d4199539ef6be5": 5,
+    "t_d9d0db29f535d7": 1,
+    "t_e1a616834f7bf0": 2,
+    "t_ebc1d8f4346655": 4,
+    "t_ed3dab1ad5d168": 2
+  }
+}
