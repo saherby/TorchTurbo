@@ -183,6 +183,8 @@ def eager_attention_forward(
 
 
 class GlmMoeDsaAttention(nn.Module):
+    indexer_cls = GlmMoeDsaIndexer
+
     def __init__(self, config: GlmMoeDsaConfig, layer_idx: int):
         super().__init__()
         self.config = config
@@ -236,7 +238,7 @@ class GlmMoeDsaAttention(nn.Module):
         self.scaling = self.qk_head_dim ** (-0.5)
         # index share: `"shared"` 层不跑 indexer，复用上一个 full 层的 top-k。
         self.skip_topk = config.indexer_types[layer_idx] == "shared"
-        self.indexer = None if self.skip_topk else GlmMoeDsaIndexer(config, layer_idx)
+        self.indexer = None if self.skip_topk else self.indexer_cls(config, layer_idx)
 
     def forward(
         self,
@@ -504,10 +506,12 @@ class GlmMoeDsaMoE(nn.Module):
 
 
 class GlmMoeDsaDecoderLayer(nn.Module):
+    attention_cls = GlmMoeDsaAttention
+
     def __init__(self, config: GlmMoeDsaConfig, layer_idx: int):
         super().__init__()
         self.hidden_size = config.hidden_size
-        self.self_attn = GlmMoeDsaAttention(config, layer_idx)
+        self.self_attn = self.attention_cls(config, layer_idx)
 
         if config.mlp_layer_types[layer_idx] == "sparse":
             self.mlp = GlmMoeDsaMoE(config)
