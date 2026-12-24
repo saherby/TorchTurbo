@@ -1,0 +1,63 @@
+src/torchturbo/models/glm_loop/configuration_glm_loop.py
+  s_87690cb13509a2::t_653a26b2255391 137-138
+  s_1804ea8f007ae9::t_535f5f4ba57e37 61,76-80,85-86,96-98
+  s_1804ea8f007ae9::t_d50da52d10662a 1-13,15-44,59-60,62,73-75,94-95,99-136,139
+  s_87690cb13509a2::t_230aafe70acc8c 14,45-58,63-72,81-84,87-93,140-147
+src/torchturbo/models/glm_loop/npu.py
+  s_87690cb13509a2::t_230aafe70acc8c 62,67,86-88,96-98,101-105,107,121-122,134-136,215-216
+  s_1804ea8f007ae9::t_535f5f4ba57e37 129-133,137-138,161-162
+  s_1804ea8f007ae9::t_5cc183ac3147c9 1-61,63-66,68-85,89-95,99-100,106,108-120,123-128,139-160,163-214,217-223
+src/torchturbo/models/glm_moe_dsa/modeling_glm_moe_dsa.py
+  s_1804ea8f007ae9::t_d50da52d10662a 186-187,241,509-510,514
+src/torchturbo/models/glm_loop/__init__.py
+  s_1804ea8f007ae9::t_5cc183ac3147c9 1-11
+src/torchturbo/models/glm_loop/model.py
+  s_1804ea8f007ae9::t_535f5f4ba57e37 16-17,85-87,113-116,129-134,136-139,171,175-177
+  s_87690cb13509a2::t_230aafe70acc8c 18,108,135,151,158-160,173
+  s_1804ea8f007ae9::t_5cc183ac3147c9 1-15,19-84,88-107,109-112,117-128,140-150,152-157,161-170,172,174,178-209
+tests/unit_tests/models/glm_loop/test_glm_loop.py
+  s_1804ea8f007ae9::t_535f5f4ba57e37 1-15,17-83,87-90,93-129,180-236,254-281,303-310,312-322,329-331,334-373
+  s_87690cb13509a2::t_653a26b2255391 16,84-86,91-92,130-179,237-253,282-302,311,323-328,332-333
+src/torchturbo/models/glm_loop/modeling_glm_loop.py
+  s_1804ea8f007ae9::t_535f5f4ba57e37 21-27,132,186,195,209-214,256-261,276-278
+  s_87690cb13509a2::t_230aafe70acc8c 29,32-39,42-43,52,54-67,103-104,116-128,179
+  s_1804ea8f007ae9::t_5cc183ac3147c9 1-20,28,30-31,40-41,44-51,53,68-102,105-115,129-131,133-178,180-185,187-194,196-208,215-255,262-275,279-314
+src/torchturbo/models/glm_loop/vision.py
+  s_1804ea8f007ae9::t_7c57fb12f1d64d 44,46
+  s_87690cb13509a2::t_230aafe70acc8c 8,105,115-131,154-157
+  s_1804ea8f007ae9::t_535f5f4ba57e37 9-10,70
+  s_1804ea8f007ae9::t_c7498663acf03f 1-7,11-43,45,47-69,71-104,106-114,132-153,158-161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "d12fe98f150af5baa68afc613fe46d4e2c8f59d0",
+  "prompts": {},
+  "sessions": {
+    "s_1804ea8f007ae9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6c5-8689-79b0-bfad-1d8318138417",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    },
+    "s_87690cb13509a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7c5-7fc2-7950-becc-f33884ee3e0d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_230aafe70acc8c": 1,
+    "t_535f5f4ba57e37": 6,
+    "t_5cc183ac3147c9": 3,
+    "t_653a26b2255391": 1,
+    "t_7c57fb12f1d64d": 2,
+    "t_c7498663acf03f": 2,
+    "t_d50da52d10662a": 3
+  }
+}
