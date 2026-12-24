@@ -1,0 +1,21 @@
+src/torchturbo/models/glm5_next/processing_glm5_next.py
+  s_ca198eef16b5bc::t_c21aedc2ee277f 50-60
+tests/models/glm5_next/test_processing_glm5_next.py
+  s_ca198eef16b5bc::t_2994c60bbb5d83 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4b10e399f12969ef7935814d1c9a3d2bf9ae7505",
+  "prompts": {},
+  "sessions": {
+    "s_ca198eef16b5bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2726b-c60a-71a2-abe3-d0d6f40fad59",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    }
+  }
+}

@@ -1,0 +1,167 @@
+src/torchturbo/models/glm5_next/lf_template.py
+  s_56099bd019d8df::t_998fc5a32a08a6 1-22
+src/torchturbo/models/glm5_next/model.py
+  s_56099bd019d8df::t_998fc5a32a08a6 1-2,5-6,7-8,10-25,26-36,47-51,53-81,87-127
+  s_3bf3851c5d42a1::t_ce0c05e6e2c8ca 4,9,37-45
+  s_3bf3851c5d42a1::t_4570929bd3366e 46
+  s_750e25f30f6239::t_b70f176bafe861 52
+  s_d1e7762fe28aea::t_5d087767f79bd7 3
+  s_d1e7762fe28aea::t_ebc1d8f4346655 82-86
+src/torchturbo/models/glm5_next/__init__.py
+  s_56099bd019d8df::t_998fc5a32a08a6 1-15
+src/torchturbo/models/glm5_next/modeling_glm5_next.py
+  s_56099bd019d8df::t_998fc5a32a08a6 1-25,27-1612,1630-1663
+  s_9e26343305f04a::t_fb1457047ffd85 26,1613-1629
+src/torchturbo/models/glm5_next/parallel_plan.py
+  s_56099bd019d8df::t_998fc5a32a08a6 1-2,3-7,8-10,11-40,41-73
+src/torchturbo/models/glm5_next/npu.py
+  s_56099bd019d8df::t_998fc5a32a08a6 1-12,14-15,16-19,21,23-24,26-31,32,34-35,36-58,59-62,67-158,160,162,189-205,209-211,242-245,248-249,255,261-262,264-266,269,274,275-278,281-285,309-333,335-350,351,364,366-369,371-372,376-377,381,383-388,389,393-394,398,399-401,404-405,409-417,426,428-816,820-834,836-854,856-977
+  s_4f2d59ad5e926e::t_e3667b3b4c9498 817-819
+  h_eb6b9e51063d35 855
+  s_9e26343305f04a::t_fb1457047ffd85 63-66
+  s_7c3e6ce4923c9f::t_7ad511d16e7080 220-223
+  s_ef01efd4f0a7ac::t_b1a45c0ca161e2 13,159,161,163-171,352-362,370,379-380,418-425
+  s_ef01efd4f0a7ac::t_15ca41f13cfc34 21,23,33
+  s_7c3e6ce4923c9f::t_6f71c31575c0f6 183-186,267-268,273,286-308,373-375,396-397,402-403
+  s_7c3e6ce4923c9f::t_5a1d3a3b6680f3 20,25,172-174,187-188,207,363,365,378,382,395,406-408,427
+  s_7c3e6ce4923c9f::t_ed3dab1ad5d168 175-182,206,208,212-219,224-241,246-247,250-254,256-260,263,270-272,279-280,334,390-392
+  s_ef01efd4f0a7ac::t_ac3670e098fe71 22
+scripts/runs/glm5_next/swift_sft.sh
+  s_56099bd019d8df::t_998fc5a32a08a6 1-10,12-37,40-114
+  h_eb6b9e51063d35 11
+src/torchturbo/models/glm5_next/mfu.py
+  s_56099bd019d8df::t_998fc5a32a08a6 2-3,6-11,13-18,63-64,66-129
+  s_750e25f30f6239::t_b70f176bafe861 1,4-5,12,19-62,65,130-132
+scripts/runs/glm5_next/lf_sft.sh
+  s_56099bd019d8df::t_998fc5a32a08a6 1-5,7-10,13-37,40-108
+  h_eb6b9e51063d35 11
+  s_d1e7762fe28aea::t_d4199539ef6be5 6,12
+scripts/runs/glm5_next/install_lf_deps.sh
+  h_eb6b9e51063d35 6
+scripts/runs/glm5_next/install_swift_deps.sh
+  h_eb6b9e51063d35 6
+scripts/runs/glm5_next/lf_sft.yaml
+  h_eb6b9e51063d35 3-4
+scripts/runs/glm5_next/swift_sft.yaml
+  h_eb6b9e51063d35 3-4
+tests/models/glm5_next/test_mfu.py
+  s_750e25f30f6239::t_8d0e1b081d31b1 1-74
+src/torchturbo/models/glm5_next/processing_glm5_next.py
+  s_ca198eef16b5bc::t_c21aedc2ee277f 50-60
+tests/models/glm5_next/test_processing_glm5_next.py
+  s_ca198eef16b5bc::t_2994c60bbb5d83 1-18
+tests/models/glm5_next/test_training.py
+  s_9e26343305f04a::t_8206aa5fe9663d 1-49
+tests/models/glm5_next/test_kda.py
+  s_ef01efd4f0a7ac::t_4248f372b19470 17-20,213-214,219-221,226,229-238,242-244,246-249,253-260
+  s_7c3e6ce4923c9f::t_0eedaebbb201ac 1,85-98,215-218,227-228,239,245,252
+  s_7c3e6ce4923c9f::t_105b88521a141a 3-4,11-15,21-30,84,100-101,103-108,110-114,116-118,120-126,128-131,134,137-139,141-143,146-148,150,152-153,155-159,161,166-167,171-180,185-203,205-212,222-225,240-241
+  s_7c3e6ce4923c9f::t_a3957f4d532aae 57,99,102,109,119,140,144,149,151,160,162-165,168-170,181-184,204,250-251
+  s_ef01efd4f0a7ac::t_b9d070e7c171a0 2,5-10,16,31-56,58-83,115,127,132-133,135-136,145,154
+src/torchturbo/engine/backends/fsdp2/checkpoint/weight_loader.py
+  s_d1e7762fe28aea::t_d4199539ef6be5 342
+  s_d1e7762fe28aea::t_ebc1d8f4346655 345
+tests/engine/backends/fsdp2/test_weight_saver.py
+  s_40c506d7af5ac6::t_431b1083f02c48 17
+docs/runs/glm5_next/README_NPU.md
+  s_40c506d7af5ac6::t_93c7b977ba13e1 23-27,29-31,33,42-43,51-52,55-60,62-65,68-70,73,75-78,84-85,108-110,113,127-129,148
+  s_40c506d7af5ac6::t_c4786cbc608080 1-22,28,34-41,44-50,53-54,61,66-67,71-72,79-83,86-107,111-112,114-126,130-147,149-175,178-179,201-238
+  s_40c506d7af5ac6::t_d272d1acd9096c 32,176-177,180-191,193-200
+  s_40c506d7af5ac6::t_319e5aed41b994 74,192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6410a40664d2d25ce67b883bc8e111c88760f27d",
+  "prompts": {},
+  "humans": {
+    "h_eb6b9e51063d35": {
+      "author": "saherby <world.zhou@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_3bf3851c5d42a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a92-56f5-7b12-9372-d598318bce9b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    },
+    "s_40c506d7af5ac6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28cfe-ad8b-79d0-ad16-d09f40f31198",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    },
+    "s_4f2d59ad5e926e": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "11a7db7e-e15b-49c6-b109-4009c4608101",
+        "model": "glink/Kimi-K3.1-Pro:glink_domestic"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    },
+    "s_56099bd019d8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259d0-82e9-7a60-9b92-0a674b25328d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    },
+    "s_750e25f30f6239": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2729d-ed91-7043-a25f-72e7d80644b3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    },
+    "s_7c3e6ce4923c9f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ca7-29f3-7941-8724-6ca14bb3cd66",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    },
+    "s_9e26343305f04a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258d5-36c7-7020-bf0a-d65e143a5024",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    },
+    "s_ca198eef16b5bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2726b-c60a-71a2-abe3-d0d6f40fad59",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    },
+    "s_d1e7762fe28aea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a281f5-3b72-7371-a705-5dba9c37ec5e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    },
+    "s_ef01efd4f0a7ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a30-61af-7a53-9b4d-8a4b910754df",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_531f9e8975f8f0": 7
+  }
+}

@@ -1,0 +1,20 @@
+scripts/runs/glm5_next/lf_sft.sh
+  h_eb6b9e51063d35 11
+scripts/runs/glm5_next/lf_sft.yaml
+  h_eb6b9e51063d35 3-4
+scripts/runs/glm5_next/swift_sft.sh
+  h_eb6b9e51063d35 11
+scripts/runs/glm5_next/swift_sft.yaml
+  h_eb6b9e51063d35 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3a430ffb5ed1ac956b38adf67920902f26aeb986",
+  "prompts": {},
+  "humans": {
+    "h_eb6b9e51063d35": {
+      "author": "saherby <world.zhou@qq.com>"
+    }
+  }
+}

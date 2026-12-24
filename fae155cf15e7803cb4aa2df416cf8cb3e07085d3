@@ -1,0 +1,664 @@
+src/torchturbo/engine/backends/fsdp2/backend.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 47,199-200,203,209,212,290-291,295-301
+tests/unit_tests/models/qwen4_exp/test_ple.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-505
+tests/unit_tests/ops/test_packed_params.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-87
+tests/integration_tests/assets/tokenizer/bailing_hybrid/tokenizer_config.json
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-194
+tests/unit_tests/models/qwen4_exp/conftest.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-40
+tests/unit_tests/engine/test_qk_clip_distributed.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-885
+src/torchturbo/engine/peft/lora.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 9-10,187-190,567-570,575-576,578-579,600-601,673-674
+src/torchturbo/models/qwen4_exp/parallel_plan.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 40-42,71-75,78
+  s_40c506d7af5ac6::t_005330238d8852 76-77
+src/torchturbo/ops/moe.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1,8-52,59,68,74,82-83,87
+tests/unit_tests/models/deepseek_v4/test_checkpoint_smoke.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-71
+tests/unit_tests/models/moonep_cpu_test_ops.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-101
+tests/integration_tests/suites.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-118
+tests/unit_tests/models/deepseek_v4/test_packed_boundaries.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-338
+tests/unit_tests/models/qwen4_exp/test_qsa_distributed.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-276
+src/torchturbo/engine/backends/fsdp2/activation_checkpointing.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 31-32
+src/torchturbo/models/qwen4_exp/configuration_qwen4_exp.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 135-136,311-319
+  s_40c506d7af5ac6::t_20dfee4fed79ba 320
+scripts/runs/qwen4_moe/swift_text_sft.yaml
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-21
+scripts/runs/qwen4_moe/install_swift_deps.sh
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-7
+tests/unit_tests/ops/npu/test_moe_permutation.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-312
+tests/unit_tests/models/test_vision_balance.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-418
+tests/unit_tests/ops/npu/test_matmul_add.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-36
+tests/integration_tests/cases/qwen3_5_moe/sft_2cpu/config.yaml
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-105
+tests/unit_tests/engine/backends/fsdp2/test_input_preparation.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-319
+tests/unit_tests/ops/npu/test_fused_rms_norm.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-27
+tests/unit_tests/models/deepseek_v4/compare_smla_loss_gn.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-274
+tests/unit_tests/models/bailing_moe_v3_vl/test_mfu.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-98
+tests/unit_tests/engine/backends/fsdp2/test_cpu_offload_grad_scaling.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-113
+tests/unit_tests/engine/backends/fsdp2/test_chunked_loss.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-593
+tests/unit_tests/ops/npu/conftest.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-11
+tests/unit_tests/models/deepseek_v4/test_mtp_router_padding.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-220
+tests/unit_tests/models/qwen3_5/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/adapters/msswift/test_stages.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-83
+tests/unit_tests/models/deepseek_v4/test_indexer_loss.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-245
+tests/unit_tests/models/test_moe_loss.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-760
+src/torchturbo/models/qwen3_moe/parallel_plan.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 27-29
+src/torchturbo/models/qwen4_exp/modeling_qwen4_exp.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 24,1333-1335,1337,1351-1395,1406,1530,1536,2414,2435,2447-2449,2454-2455,2558,2567-2585,2615
+src/torchturbo/ops/providers/npu/_kernels/virtual_expert_planner.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-356
+tests/unit_tests/engine/test_core.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-1579
+tests/unit_tests/models/modules/attention/gdn/test_forward.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-220
+tests/unit_tests/models/qwen4_exp/test_mtp.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-449
+tests/unit_tests/engine/backends/fsdp2/test_weight_saver_cpu_parameters.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-459
+tests/unit_tests/scripts/test_merge_lora_adapter.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-215
+tests/unit_tests/detector/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/engine/backends/fsdp2/test_weight_saver.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-145
+tests/unit_tests/adapters/msswift/test_dpo_dataloader.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-106
+src/torchturbo/ops/base.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 8,47-54
+tests/unit_tests/models/deepseek_v4/test_wo_absorption_lora.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-144
+tests/unit_tests/models/qwen3_5/test_vision_balance.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-229
+tests/unit_tests/models/modules/test_cpu_resident.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-978
+tests/unit_tests/models/test_grouped_linear.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-52
+tests/unit_tests/runtime/npu_shmem_fixtures.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-31
+tests/unit_tests/adapters/llamafactory_v0/test_trainer.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-418
+tests/unit_tests/models/qwen3_5/test_fused_ba_projection.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-29
+tests/unit_tests/models/bailing_moe_v3_vl/test_swift_integration.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-822
+tests/unit_tests/engine/backends/fsdp2/test_dspark_loss.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-139
+tests/unit_tests/engine/backends/fsdp2/test_lora_checkpoint.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-180
+tests/unit_tests/ops/npu/test_grouped_matmul.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-151
+tests/unit_tests/models/test_logits_to_keep.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-227
+src/torchturbo/engine/args.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 183,533-543,862
+tests/unit_tests/engine/test_peft_weights.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-99
+tests/integration_tests/cases/qwen3_5_moe/sft_2npu/golden_values_npu.json
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-162
+tests/unit_tests/models/test_packed_ulysses_distributed.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-195
+tests/unit_tests/models/bailing_moe_v3_vl/test_lf_image_parity.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-247
+tests/integration_tests/README.md
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-273
+src/torchturbo/models/modules/moe/utils.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 139,151,154-156,226-227,233-238
+  s_40c506d7af5ac6::t_e18e9829829429 239
+tests/unit_tests/engine/test_input_validation.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-112
+tests/unit_tests/engine/test_muon_offload_distributed.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-162
+tests/unit_tests/models/qwen4_exp/test_mfu.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-71
+tests/unit_tests/ops/test_kda_dispatch.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-98
+src/torchturbo/runtime/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 3,15
+src/torchturbo/models/bailing_hybrid/parallel_plan.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 48-50
+tests/unit_tests/engine/test_model_fqn.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-209
+tests/unit_tests/models/deepseek_v4/test_post_attention_hc_ops.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-201
+src/torchturbo/models/bailing_hybrid/modeling_bailing_moe_v3.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1245-1246
+tests/unit_tests/adapters/llamafactory_v0/test_patches.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-796
+tests/unit_tests/adapters/msswift/test_dpo_lora.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-259
+tests/unit_tests/models/qwen4_exp/test_multimodal.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-146
+tests/unit_tests/ops/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/models/qwen3_5_moe/test_moe.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-135
+tests/unit_tests/models/test_bailing_attention.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-288
+tests/unit_tests/engine/backends/fsdp2/test_dcp_optimizer.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-173
+tests/unit_tests/engine/test_qk_clip_plan.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-318
+tests/unit_tests/models/glm_moe_dsa/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/models/qwen4_exp/test_model.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-981
+tests/unit_tests/models/test_vision_balance_communication.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-179
+src/torchturbo/engine/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 71,133
+tests/unit_tests/ops/npu/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+src/torchturbo/models/modules/moe/router.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 290-295,319,349-352,374
+src/torchturbo/models/kimi_k25/parallel_plan.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 38-40
+tests/integration_tests/workflow.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-411
+tests/unit_tests/engine/test_args.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-243
+tests/unit_tests/models/glm_moe_dsa/test_packed_inputs.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-37
+tests/unit_tests/engine/backends/fsdp2/test_checkpoint_distributed.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-277
+src/torchturbo/engine/core.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 36,207-208,213,1274-1279,1284-1288,1315,1421,1425-1431,1436,1439,1441-1445,1454
+tests/unit_tests/models/qwen4_exp/test_group_rms_norm.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-39
+tests/unit_tests/models/test_attention_transformer_engine.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-822
+tests/unit_tests/ops/test_grouped_matmul.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-65
+tests/unit_tests/adapters/llamafactory_v0/test_native_integration.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-168
+tests/integration_tests/cases/bailing_v3/sft_16npu/golden_values_npu.json
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-128
+tests/unit_tests/ops/npu/test_fused_swiglu.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-26
+tests/unit_tests/utils/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+src/torchturbo/models/modules/moe/config_converter.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 20
+src/torchturbo/ops/providers/native/grouped_matmul.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 9-17,29,34-35,45,52-64,69
+tests/unit_tests/models/qwen4_exp/test_ple_precision_distributed.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-202
+tests/unit_tests/models/qwen4_exp/test_ple_distributed.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-336
+tests/unit_tests/models/qwen3_5/test_packed_inputs.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-338
+tests/unit_tests/models/modules/test_lm_loss.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-601
+tests/unit_tests/engine/test_freeze.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-260
+tests/unit_tests/models/qwen4_exp/test_multimodal_distributed.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-265
+src/torchturbo/models/qwen4_moe/swift_template.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-38
+tests/integration_tests/assets/sft_test/data.json
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-42
+tests/unit_tests/models/test_attention_npu.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-319
+tests/unit_tests/ops/providers/npu/test_gdn_l2norm.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-59
+src/torchturbo/ops/providers/npu/_kernels/virtual_expert_weights.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-218
+tests/unit_tests/engine/backends/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/models/bailing_hybrid/test_model.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-101
+tests/unit_tests/scripts/test_dpo_scripts.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-61
+tests/unit_tests/test_plugins.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-177
+tests/unit_tests/adapters/llamafactory_v0/test_config.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-536
+tests/unit_tests/models/qwen4_exp/test_reference.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-225
+src/torchturbo/models/modules/moe/moe_layer.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 19-23,133-139,153-154,162-172,178-194,196-198,200-221
+src/torchturbo/runtime/cpu.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 58-60,63,66-73
+tests/unit_tests/engine/backends/fsdp2/test_activation_checkpointing.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-285
+src/torchturbo/ops/providers/native/gated_delta_rule.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 11-17,19,74-216
+src/torchturbo/ops/ops.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 9,13,21,25,27,32,38,42,46-47,90
+tests/unit_tests/models/qwen3_5/test_vision_balance_swift.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-202
+tests/unit_tests/models/moonep_training_reference.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-144
+src/torchturbo/ops/providers/native/qsa.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-182
+tests/unit_tests/engine/backends/fsdp2/test_backend_plan.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-1338
+tests/unit_tests/engine/backends/fsdp2/test_cpu_offload_optimizer.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-408
+tests/unit_tests/engine/test_config.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-774
+tests/unit_tests/engine/backends/fsdp2/test_prefetch.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-809
+tests/unit_tests/engine/backends/fsdp2/test_weight_loader.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-228
+tests/unit_tests/ops/npu/test_plan_virtual_expert_routes.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-115
+tests/unit_tests/adapters/llamafactory_v0/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+src/torchturbo/models/modules/moe/moe_config.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 64-65,81-94
+tests/unit_tests/ops/providers/npu/test_varlen_metadata.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-136
+tests/integration_tests/cases/qwen3_5_moe/sft_2cpu/golden_values_cpu.json
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-152
+tests/integration_tests/cases/qwen3_5_moe/sft_2npu/config.yaml
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-112
+tests/unit_tests/models/deepseek_v4/test_mtp.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-505
+tests/unit_tests/engine/test_muon_redistribution.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-531
+tests/unit_tests/models/flash_attention_fakes.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-37
+src/torchturbo/ops/providers/native/hybrid_ep.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-229
+tests/unit_tests/models/test_weight_converter_tied.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-72
+tests/unit_tests/models/bailing_hybrid/test_moe.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-228
+tests/unit_tests/ops/test_deepseek_v4_npu_providers.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-67
+src/torchturbo/ops/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 11,15
+src/torchturbo/ops/providers/cuda/grouped_matmul.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 9,30,37-47
+src/torchturbo/ops/providers/native/causal_conv1d.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 11-15,17,69-113
+tests/unit_tests/models/test_moe_routing_result.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-72
+tests/unit_tests/models/test_qk_clip_attention.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-406
+tests/unit_tests/runtime/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+src/torchturbo/models/deepseek_v4/model.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 20,573
+tests/unit_tests/adapters/msswift/test_trainer_packed.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-333
+docker/npu/Dockerfile_aarch64
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 34-46,48-51,55
+tests/unit_tests/engine/test_fsdp_muon_distributed.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-579
+tests/unit_tests/models/test_moe_adapter_config.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-195
+tests/unit_tests/registry/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/models/bailing_moe_v3_vl/test_lf_integration.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-542
+src/torchturbo/runtime/npu.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 3,5-6,8-12,15-18,20,22-27,52-186,269,271,298-335,403-639
+tests/unit_tests/models/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/adapters/msswift/test_launcher.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-27
+src/torchturbo/models/llada2_moe/parallel_plan.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 31-33
+tests/unit_tests/runtime/test_npu_shmem.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-134
+tests/unit_tests/ops/test_dispatch.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-1056
+tests/unit_tests/models/test_turbo_ulysses_attention.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-367
+tests/integration_tests/assets/tokenizer/qwen3_5_moe/video_preprocessor_config.json
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-21
+tests/unit_tests/models/bailing_moe_v3_vl/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/engine/backends/fsdp2/test_cpu_resident_checkpoint.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-458
+tests/unit_tests/ops/npu/test_virtual_expert_grad_reduce.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-86
+tests/unit_tests/models/test_moonep_distributed_training.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-58
+tests/unit_tests/models/glm5_next/__init__.py
+  s_40c506d7af5ac6::t_510ed2c064c967 1
+src/torchturbo/ops/providers/npu/plan_virtual_expert_routes.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-52
+tests/unit_tests/models/test_base.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-114
+tests/unit_tests/adapters/msswift/test_config.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-867
+src/torchturbo/engine/backends/fsdp2/checkpoint/weight_saver.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 36,62-64,383
+tests/unit_tests/adapters/msswift/test_inputs_bridging.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-461
+src/torchturbo/models/modules/moe/grouped_linear.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-71
+src/torchturbo/ops/providers/npu/virtual_expert_grad_reduce.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-86
+tests/unit_tests/models/deepseek_v4/test_packed_inputs.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-255
+src/torchturbo/ops/dispatcher.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 4,11,17,19,41,43-58,78,92,119,122-126,130-171,174,177-184,283,287-292,366,385-401,404-405,411,439-450,588-626,676,683,691-700,709,712-723,725-732,738-742,744-745,818-974
+  s_40c506d7af5ac6::t_df501a2b132ff0 975
+src/torchturbo/models/modules/moe/token_dispatcher.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 16,22,33-43,135-137,140-149,179-182,184,189,191,246,252,255-258,262,266-271,280-578
+src/torchturbo/runtime/base.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 4,6,10-20,54-129,134,146-212,257-271,290,293
+src/torchturbo/models/deepseek_v4/mtp.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 13,205
+src/torchturbo/ops/providers/npu/_kernels/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/engine/test_engine_config_loading.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-1483
+tests/unit_tests/integration/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/models/deepseek_v4/test_sfa_padding_precision.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-130
+tests/unit_tests/models/bailing_moe_v3_vl/test_optimizer_recipe.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-170
+tests/unit_tests/models/qwen4_exp/test_ple_loading.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-175
+tests/unit_tests/models/test_qk_clip_wiring.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-173
+tests/unit_tests/parallel/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/ops/npu/test_virtual_expert_weight_exchange.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-34
+tests/unit_tests/models/deepseek_v4/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/models/qwen4_exp/test_qsa_varlen.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-141
+tests/unit_tests/models/qwen3_moe/test_model.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-83
+src/torchturbo/models/qwen4_moe/model.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-65
+tests/unit_tests/models/test_token_dispatcher.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-222
+tests/unit_tests/engine/backends/fsdp2/test_checkpoint_layout.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-225
+tests/unit_tests/models/deepseek_v4/test_ops_precision.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-510
+tests/unit_tests/models/test_qwen4_moe.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-167
+tests/unit_tests/models/qwen3_moe/test_chunked_loss_contract.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-51
+tests/unit_tests/models/qwen3_5/test_chunked_loss_contract.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-59
+src/torchturbo/ops/providers/npu/qsa.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-104
+tests/unit_tests/ops/test_qsa.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-41
+tests/unit_tests/models/bailing_hybrid/test_packed_attention_mask.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-175
+tests/unit_tests/models/test_moe_router.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-337
+src/torchturbo/models/qwen4_moe/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-15
+tests/unit_tests/parallel/test_fsdp_plan.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-132
+src/torchturbo/ops/providers/npu/matmul_add.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 9,39-89
+src/torchturbo/models/modules/moe/virtual_expert_load_balancer.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-703
+src/torchturbo/ops/providers/npu/virtual_expert_weight_exchange.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-74
+tests/unit_tests/ops/test_moonep_npu_providers.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-37
+tests/unit_tests/scripts/test_dcp_to_hf.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-417
+tests/unit_tests/engine/test_grouped_mlp_lora.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-118
+.agents/skills/torchturbo-add-config/SKILL.md
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 25-26,106-107,112
+tests/unit_tests/adapters/msswift/test_dpo_moe_loss.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-292
+tests/unit_tests/models/test_moe_experts.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-158
+tests/integration_tests/assets/tokenizer/qwen3_5_moe/tokenizer_config.json
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-192
+tests/unit_tests/engine/test_muon_optimizer.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-4132
+tests/unit_tests/models/deepseek_v4/run_alignment.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-90
+tests/unit_tests/engine/backends/fsdp2/test_dcp_node_shared.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-712
+tests/unit_tests/engine/test_packed_inputs.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-273
+tests/unit_tests/engine/test_utils.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-87
+tests/unit_tests/models/qwen4_exp/test_qsa_attention.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-316
+tests/unit_tests/models/qwen4_exp/test_qsa_folded_heads.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-51
+tests/unit_tests/models/test_moe_adapter_routing.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-243
+src/torchturbo/engine/backends/fsdp2/checkpoint/dcp.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 23,89-108,144-152,242,244,248,276-278,290,308,317-318,321,341,352,383-384,404-405,435-437,441
+tests/unit_tests/models/modules/attention/ulysses/test_all_to_all_single_opt_in.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-197
+tests/unit_tests/models/qwen4_exp/test_parallel_plan.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-92
+tests/unit_tests/registry/test_registry.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-145
+tests/unit_tests/adapters/msswift/test_qwen38_template.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-501
+src/torchturbo/models/deepseek_v4/parallel_plan.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 71-73
+src/torchturbo/models/qwen4_exp/model.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 4,20-23,28,31,45-49,140-141,145,149-152,170-172,185-189,265-274,288
+src/torchturbo/ops/registry.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 45
+tests/integration_tests/cases/bailing_v3/sft_16npu/config.yaml
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-80
+tests/unit_tests/engine/backends/fsdp2/test_dcp.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-357
+tests/unit_tests/models/deepseek_v4/test_chunked_loss_contract.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-159
+tests/unit_tests/models/test_moe_probability_weighting.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-374
+tests/unit_tests/engine/backends/fsdp2/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/ops/test_hybrid_ep.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-92
+scripts/runs/qwen4_moe/swift_text_sft.sh
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-117
+tests/unit_tests/scripts/test_dequant.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-624
+tests/unit_tests/utils/test_transformers_utils.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-154
+src/torchturbo/ops/plugins.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-338
+tests/unit_tests/models/kimi_k25/test_chunked_loss_contract.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-58
+tests/unit_tests/models/modules/attention/gdn/test_model_adapters.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-55
+tests/unit_tests/runtime/test_runtime.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-632
+tests/unit_tests/ops/test_npu_matmul_add.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-31
+tests/unit_tests/models/deepseek_v4/test_moe_ops.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-174
+tests/unit_tests/engine/backends/fsdp2/test_checkpoint_manager.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-948
+tests/unit_tests/detector/test_detector.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-116
+tests/unit_tests/engine/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/integration/test_integration.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-105
+tests/unit_tests/ops/npu/test_npu_fused_rotary_pos_embedding.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-53
+tests/unit_tests/models/qwen3_5/test_mtp.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-337
+src/torchturbo/ops/providers/npu/moe_permutation.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 16,19-21,35,45,54-56,78,83-87,89-91,94,97,100,102-103,143,188-189,206,209
+src/torchturbo/engine/config.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 487-489,492-506,1344-1346
+src/torchturbo/ops/providers/native/rms_norm.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 23-61
+tests/integration_tests/assets/tokenizer/bailing_hybrid/tokenizer.json
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-2058
+src/torchturbo/models/qwen3_5_moe/parallel_plan.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 38-40
+tests/unit_tests/models/test_virtual_expert_load_balancer.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-215
+tests/unit_tests/models/glm_moe_dsa/test_chunked_loss_contract.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-50
+src/torchturbo/ops/providers/npu/grouped_matmul.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 11-27,37,42,44,50,52,54,56-57,66-70,95,99-118
+src/torchturbo/engine/peft/weights.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 6,164-165,178-179,242-254
+  s_40c506d7af5ac6::t_feca3c22acc82b 255-256
+src/torchturbo/engine/plugins.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 11-14,69-70,77-78,134-141,191
+tests/unit_tests/engine/backends/fsdp2/test_optimizer_memory.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-412
+tests/unit_tests/engine/test_checkpoint_metadata.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-205
+tests/unit_tests/models/deepseek_v4/inference/model.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-828
+src/torchturbo/models/base.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 11,68-72
+tests/integration_tests/assets/sft_test/dataset_info.json
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-10
+src/torchturbo/ops/providers/native/moe_permutation.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 6,11,29,34-45,63-64,66-67,70,72-75
+tests/integration_tests/assets/tokenizer/qwen3_5_moe/preprocessor_config.json
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-21
+scripts/runs/config_example.yaml
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 122,124-125
+.agents/skills/torchturbo-add-op/SKILL.md
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 19
+src/torchturbo/ops/providers/cuda/moe_permutation.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1,15,39-86,99-101,109,114-119,126-127,131-133,135,138,169-171,174,182
+tests/integration_tests/run_test.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-46
+tests/integration_tests/assets/tokenizer/qwen3_5_moe/tokenizer.json
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-2058
+src/torchturbo/models/glm_moe_dsa/parallel_plan.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 31-33
+.agents/skills/torchturbo-add-op/references/integration-workflow.md
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 189,203,210,221,228
+tests/integration_tests/checkpoint_generator.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-175
+tests/unit_tests/models/kimi_k25/test_packed_attention_mask.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-261
+tests/unit_tests/models/test_attention_interface.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-791
+tests/integration_tests/metrics_comparer.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-218
+tests/unit_tests/models/qwen4_exp/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/models/test_moonep_distributed_training_npu.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-59
+src/torchturbo/ops/providers/npu/rms_norm.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 4,10-18,30,36-58
+tests/unit_tests/ops/npu/test_hybrid_ep.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-63
+tests/unit_tests/ops/providers/npu/test_gdn_kkt.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-133
+src/torchturbo/models/modules/moe/experts.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 9-10,17,24,39-62,77-81,83,161-162,164-165,168-174,190-191,199,202,206,209,221-251,259-268,270-275
+tests/unit_tests/models/bailing_moe_v3_vl/test_model.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-1257
+tests/unit_tests/models/deepseek_v4/test_alignment.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-706
+tests/unit_tests/adapters/msswift/test_registry.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-524
+tests/unit_tests/models/test_moe_alltoall_distributed.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-196
+tests/unit_tests/ops/test_moe_permutation_providers.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-454
+src/torchturbo/models/weight_converter.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 105,111,144,147,164-166,170,209,225,242
+tests/unit_tests/models/modules/attention/ulysses/test_input_rules.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-83
+tests/unit_tests/adapters/__init__.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1
+tests/unit_tests/models/deepseek_v4/test_turbo_vs_base_precision.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-97
+tests/unit_tests/models/bailing_hybrid/test_chunked_loss_contract.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-63
+tests/unit_tests/models/test_vision_balance_distributed.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-210
+tests/unit_tests/models/qwen3_5_moe/test_chunked_loss_contract.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-98
+src/torchturbo/ops/providers/npu/hybrid_ep.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-49
+tests/unit_tests/engine/backends/fsdp2/test_adamw_swap_checkpoint.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-328
+tests/unit_tests/models/qwen4_exp/test_cpu_parameters.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-79
+src/torchturbo/models/qwen4_moe/configuration_qwen4_moe.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-61
+tests/unit_tests/ops/test_plugins_npu.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-49
+src/torchturbo/ops/providers/native/matmul_add.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 33-57
+tests/unit_tests/engine/test_lr_scheduler.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-313
+src/torchturbo/models/qwen4_exp/mfu.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 86,96-111,144
+tests/unit_tests/ops/test_moe_permutation_contract.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-462
+src/torchturbo/models/qwen4_exp/qsa.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 12-13,32,60-79,134-137
+tests/unit_tests/ops/npu/test_kda.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-104
+tests/unit_tests/models/deepseek_v4/test_sp_kv_grad.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-106
+tests/unit_tests/ops/test_npu_cross_entropy_loss.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-125
+tests/unit_tests/engine/test_packed_loss_scaling_distributed.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-346
+tests/unit_tests/ops/test_plugins.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-666
+tests/unit_tests/models/llada2_moe/test_model.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-162
+tests/unit_tests/models/bailing_moe_v3_vl/test_lf_text_parity.py
+  s_40c506d7af5ac6::t_8bccc8a35da0f8 1-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fae155cf15e7803cb4aa2df416cf8cb3e07085d3",
+  "prompts": {},
+  "sessions": {
+    "s_40c506d7af5ac6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28cfe-ad8b-79d0-ad16-d09f40f31198",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "saherby <world.zhou@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_510ed2c064c967": 15,
+    "t_8bccc8a35da0f8": 15
+  }
+}

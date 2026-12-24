@@ -1,0 +1,20 @@
+scripts/runs/glm5_next/install_lf_deps.sh
+  h_eb6b9e51063d35 6
+scripts/runs/glm5_next/install_swift_deps.sh
+  h_eb6b9e51063d35 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dc570144f5f376c81941ebb892edf59e12dc89e3",
+  "prompts": {},
+  "humans": {
+    "h_eb6b9e51063d35": {
+      "author": "saherby <world.zhou@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02d37060e87f5d": 1,
+    "t_341d645f6589dc": 2
+  }
+}
